@@ -17,5 +17,10 @@ dist/Game.js
 dist/Game.js.map
 dist.zip
 
-package-lock.json
 instant-games-bridge-develop
+.release/
+
+dist/js/portal-bridge.js
+
+dist/LICENSE.txt
+dist/notices/
