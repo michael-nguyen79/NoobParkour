@@ -25,10 +25,6 @@ export function releaseEnvironment(env = process.env) {
 
 export async function finalizeRelease(root) {
   await copyFile(
-    path.join(root, ".funnygames/portal-bridge.js"),
-    path.join(root, "dist/js/portal-bridge.js"),
-  );
-  await copyFile(
     path.join(root, "LICENSE"),
     path.join(root, "dist/LICENSE.txt"),
   );

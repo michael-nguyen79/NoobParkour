@@ -4,7 +4,7 @@ import vm from "node:vm";
 import test from "node:test";
 test("standalone bridge never enables SDKs or grants ad rewards and preserves local saves", async () => {
   const source = await readFile(
-    new URL("./portal-bridge.js", import.meta.url),
+    new URL("../dist/js/portal-bridge.js", import.meta.url),
     "utf8",
   );
   const listeners = {};

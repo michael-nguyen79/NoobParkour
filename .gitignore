@@ -20,7 +20,6 @@ dist.zip
 instant-games-bridge-develop
 .release/
 
-dist/js/portal-bridge.js
 
 dist/LICENSE.txt
 dist/notices/
