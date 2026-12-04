@@ -4,7 +4,7 @@ export enum MetrikaEvent {
 
 class MetrikaStaticManager {
     reachGoal(event:MetrikaEvent | string) : void {
-        ym(95231871, 'reachGoal', event);
+        if (typeof ym === 'function') ym(95231871, 'reachGoal', event);
     }
 }
 
